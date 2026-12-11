@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/">
+        <file>data/pinyin/kMandarin_8105.txt</file>
+        <file>data/pinyin/LICENSE.txt</file>
+        <file>data/pinyin/NOTICE.txt</file>
+        <file>icons/add.svg</file>
+        <file>icons/check-white.svg</file>
+        <file>icons/step-up.svg</file>
+        <file>icons/step-down.svg</file>
+        <file>icons/chevron-down.svg</file>
+        <file>icons/chevron-up.svg</file>
+        <file>icons/exit.ico</file>
+        <file>icons/experiment.ico</file>
+        <file>icons/lexkey.ico</file>
+        <file>icons/info.ico</file>
+        <file>icons/item.ico</file>
+        <file>icons/pin_off.svg</file>
+        <file>icons/pin_on.svg</file>
+        <file>icons/setting.ico</file>
+        <file>icons/settings.svg</file>
+        <file>icons/taskbar_window.ico</file>
+    </qresource>
+</RCC>

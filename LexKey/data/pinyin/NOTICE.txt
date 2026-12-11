@@ -1,0 +1,14 @@
+Third-party attribution
+======================
+
+Data file: kMandarin_8105.txt
+Upstream project: https://github.com/mozillazg/pinyin-data
+Pinned upstream revision: 056e333e26926c3f532519264ec32a6c71aafed2 (v0.16.1)
+Copyright (c) 2016 mozillazg
+License: MIT; the complete license text is included in LICENSE.txt.
+
+The upstream project describes this file as the most common pronunciation for
+the 8,105 characters in the 2013 General Standard Chinese Characters Table.
+LexKey uses the first reading for each character to generate search-only
+full-pinyin and initial aliases. It does not perform contextual polyphonic
+character disambiguation. User-maintained phrase aliases take precedence.
