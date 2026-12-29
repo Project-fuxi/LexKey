@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 常见问题与使用帮助
+    url: https://github.com/Project-fuxi/LexKey/blob/main/docs/FAQ.md
+    about: 下载状态、快捷输入、数据迁移和备份。
+  - name: 安全漏洞报告
+    url: https://github.com/Project-fuxi/LexKey/security
+    about: 先查看安全报告渠道，不要在公开 Issue 透露漏洞细节或真实凭据。
