@@ -2,7 +2,7 @@
 (()=>{
  const u=new URL(location.href), saved=k=>{try{return localStorage.getItem(k)}catch{return null}};
  document.documentElement.dataset.direction=u.searchParams.get('design')==='index'?'index':'paper';
- const scene=u.searchParams.get('scene')||saved('lexkey-scene');
+ const scene=u.searchParams.get('scene');
  document.documentElement.dataset.scene=['ink','catalogue'].includes(scene)?scene:'bookmark';
  const mode=u.searchParams.get('mode')||saved('lexkey-mode')||'classic';
  const theme=u.searchParams.get('theme')||saved('lexkey-series-theme')||'night';
