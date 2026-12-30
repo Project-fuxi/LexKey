@@ -168,3 +168,7 @@
  :root[data-direction=paper] #top::before,:root[data-direction=paper].illustrated #top .scene::before{transition:opacity .4s ease}
  :root[data-direction=paper].switching-art #top::before,:root[data-direction=paper].switching-art.illustrated #top .scene::before{opacity:0}
 }
+
+/* Keep the recording within the column at the tablet breakpoint. */
+#l-suite .replay video{min-width:0;max-width:100%;height:auto}
+@media(max-width:900px){#l-suite .replay{flex-direction:column;align-items:stretch;gap:24px}#l-suite .replay video{width:100%}}

@@ -31,7 +31,7 @@
    schedule();
  }
  function mode(set=false){const anime=doc.classList.contains('illustrated');modes.forEach(b=>b.setAttribute('aria-pressed',String(anime===(b.dataset.mode==='anime'))));if(set){const value=anime?'anime':'classic';remember('lexkey-mode',value);urlState('mode',value);}}
- function light(set=false){const night=doc.classList.contains('night');if(theme){theme.setAttribute('aria-label',night?'切换为日间主题':'切换为夜间主题');theme.setAttribute('aria-pressed',String(night));}if(set){const value=night?'night':'light';remember('lexkey-series-theme',value);urlState('theme',value);}}
+ function light(set=false){const night=doc.classList.contains('night');if(theme){theme.setAttribute('aria-label',night?'切换为日间主题':'切换为夜间主题');theme.setAttribute('aria-pressed',String(night));}if(set){const value=night?'night':'light';remember('l-series-theme',value);remember('lexkey-series-theme',value);urlState('theme',value);}}
  mode();light();modes.forEach(b=>b.addEventListener('click',()=>{doc.classList.toggle('illustrated',b.dataset.mode==='anime');mode(true);const stage=document.querySelector('.scene');if(stage&&b.dataset.mode==='anime'){stage.classList.remove('is-entering');void stage.offsetWidth;stage.classList.add('is-entering');stage.addEventListener('animationend',()=>stage.classList.remove('is-entering'),{once:true});}}));
  theme?.addEventListener('click',()=>{doc.classList.toggle('night');light(true);});
  if(family){family.addEventListener('keydown',e=>{if(e.key==='Escape'){family.open=false;family.querySelector('summary').focus();}});family.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>family.open=false));document.addEventListener('click',e=>{if(family.open&&!family.contains(e.target))family.open=false;});}
