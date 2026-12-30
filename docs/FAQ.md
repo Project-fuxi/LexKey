@@ -6,9 +6,9 @@
 
 语钥主要用于集中管理常用文字、模板与快捷输入；支持按组查找或通过关键词、备注、搜索别名匹配短语。普通短语与密码箱是不同的功能，不要把密码明文保存在短语中。
 
-## 为什么官网没有安装器下载按钮？
+## 在哪里下载语钥？
 
-首发尚未开放。网站公开的界面和历史开发记录不等于安装包已经发行。请以 [GitHub Releases](https://github.com/Project-fuxi/LexKey/releases) 为准，不要从非官方网页下载自称正式版的文件。
+[官网](https://project-fuxi.github.io/LexKey/#download) 提供 Windows x64 安装版和便携版。1.0.0.8 未签名。请以 [GitHub Releases](https://github.com/Project-fuxi/LexKey/releases) 为准，不要从非官方网页下载自称正式版的文件。
 
 ## 快捷输入没有出现在目标应用，怎样处理？
 

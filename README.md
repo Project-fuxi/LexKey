@@ -16,15 +16,15 @@
 
 语钥把散落在文档、聊天窗口与备忘录中的常用文字整理成可随时调用的短语库。选择一条短语，将内容送回正在编辑的窗口；需要保存凭据时，则使用与普通短语分开的密码箱。
 
-> **发行状态：尚未开放公开下载。** 当前已有 Windows 桌面开发版在使用，正式安装包仍待完成发行审核。GitHub Releases 暂无公开稳定版；不提供旧候选包、内部构建或未经校验的镜像。
+> [下载语钥 1.0.0.8 / Windows x64](https://github.com/Project-fuxi/LexKey/releases/tag/v1.0.0.8) · 安装版和便携版均未签名，请核对 SHA-256。
 
 ## 下载与安装
 
 | 渠道 | 用途 | 状态 |
 | --- | --- | --- |
-| [GitHub Releases](https://github.com/Project-fuxi/LexKey/releases) | 正式及历史发行文件、更新说明、校验清单 | 待首发 |
+| [GitHub Releases](https://github.com/Project-fuxi/LexKey/releases) | 正式及历史发行文件、更新说明、校验清单 | 已发布 |
 | [产品官网](https://project-fuxi.github.io/LexKey/#download) | 下载指引和安装注意事项 | 已上线 |
-| [AI Agent / 脚本安装指南](docs/DOWNLOAD.md) | 查询正式发行、验证下载及启动安装器 | 待公开发行包 |
+| [AI Agent / 脚本安装指南](docs/DOWNLOAD.md) | 查询正式发行、验证下载及启动安装器 | 未签名安装器不支持自动安装 |
 
 目标平台为 Windows x64。安装版计划包含 Qt 运行库，不要求用户自行安装开发环境。单独的便携版、具体支持版本及其他平台，以实际发行说明为准。
 
