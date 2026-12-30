@@ -1,10 +1,10 @@
 /* LexKey · Blue bookmark / V5 preview. All active elements remain in the page. */
 :root[data-direction=paper] {
-  --folio:url("art/classic-light.webp");
+  --folio:url("art/classic-light.webp?v=hd2");
 }
-:root[data-direction=paper].night {--folio:url("art/classic-night.webp")}
-:root[data-direction=paper].illustrated {--folio:url("art/anime-light.webp")}
-:root[data-direction=paper].illustrated.night {--folio:url("art/anime-night.webp")}
+:root[data-direction=paper].night {--folio:url("art/classic-night.webp?v=hd2")}
+:root[data-direction=paper].illustrated {--folio:url("art/anime-light.webp?v=hd2")}
+:root[data-direction=paper].illustrated.night {--folio:url("art/anime-night.webp?v=hd2")}
 
 /* Classic cover. Anchor the loop's tip to the lower margin and let the
    substrate approach the original page colour under small print. */
@@ -146,10 +146,10 @@
   }
 }
 
-:root[data-direction=paper][data-scene=ink]{--folio:url("art/ink-classic.png")}
-:root[data-direction=paper][data-scene=catalogue]{--folio:url("art/catalogue-classic.png")}
-:root[data-direction=paper][data-scene=ink].illustrated{--folio:url("art/ink-anime.png")}
-:root[data-direction=paper][data-scene=catalogue].illustrated{--folio:url("art/catalogue-anime.png")}
+:root[data-direction=paper][data-scene=ink]{--folio:url("art/ink-classic.webp?v=hd2")}
+:root[data-direction=paper][data-scene=catalogue]{--folio:url("art/catalogue-classic.webp?v=hd2")}
+:root[data-direction=paper][data-scene=ink].illustrated{--folio:url("art/ink-anime.webp?v=hd2")}
+:root[data-direction=paper][data-scene=catalogue].illustrated{--folio:url("art/catalogue-anime.webp?v=hd2")}
 :root[data-scene=ink].night:not(.illustrated) #top::before{opacity:.36;mix-blend-mode:luminosity}
 :root[data-scene=catalogue]:not(.night,.illustrated) #top::before{mask-image:linear-gradient(90deg,transparent 26%,#000 82%),linear-gradient(#000 80%,transparent 98%);mask-composite:intersect}
 :root[data-direction=paper][data-scene]:not([data-scene=bookmark]).illustrated #top .scene::before{background-size:94% auto;height:calc(var(--frame-w) * .4071);top:calc(50% - var(--frame-w) * .20355);background-position:left center;mask-image:linear-gradient(90deg,#000 0 55%,transparent 68%),linear-gradient(transparent,#000 10% 85%,transparent);mask-composite:intersect}

@@ -30,7 +30,7 @@
 .replay p,.calendar p{max-width:26em}.replay h2,.calendar h2{font-size:clamp(30px,3vw,48px);line-height:1.24;margin:16px 0}
 .calendar select,.calendar output{font:inherit;border:1px solid var(--line);padding:8px;border-radius:10px;background:white;color:var(--deep)}
 .calendar output{display:block;margin-top:18px;padding:16px;font-weight:bold}
-.pose{flex:none;width:clamp(150px,18vw,280px);aspect-ratio:1;background:url(assets/poses.webp) 0 0/200% 200% no-repeat}
+.pose{flex:none;width:clamp(150px,18vw,280px);aspect-ratio:1;background:url(assets/poses.webp?v=hd2) 0 0/200% 200% no-repeat}
 .files,.found,.searching,.waiting{background-image:url(assets/delivery11.webp?v=hd1)}
 .files,.eyes{background-position:100% 0}.searching,.parcel{background-position:0 100%}.wave,.found{background-position:100% 100%}
 .guide .pose{width:clamp(84px,9vw,134px)}

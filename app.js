@@ -14,7 +14,7 @@
      const mode=doc.classList.contains('illustrated')?'anime':'classic';
      const light=doc.classList.contains('night')?'night':'light';
      const image=new Image();
-     image.src='art/'+(next==='bookmark'?mode+'-'+light+'.webp':next+'-'+mode+'.png');
+     image.src='art/'+(next==='bookmark'?mode+'-'+light+'.webp':next+'-'+mode+'.webp')+'?v=hd2';
      timer=setTimeout(async()=>{
        try{await image.decode()}catch{if(token===revision)schedule();return}
        if(token!==revision||document.hidden)return;

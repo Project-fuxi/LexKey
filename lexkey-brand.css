@@ -1,7 +1,7 @@
 /* LexKey brand exploration. Navigation and component language belong to L-series;
    its art and layout are independently designed around storing and recalling language. */
 :root{
- --view:url('assets/lexkey-paper-art.webp');
+ --view:url('assets/lexkey-paper-art.webp?v=hd2');
  --hero-base:#e0e7f4;
  --hero-height:950px;
  --hero-copy:#365174;
@@ -11,7 +11,7 @@
  --hero-heading-width:1120px;
 }
 :root.night{
- --view:url('assets/lexkey-ink-night.webp');
+ --view:url('assets/lexkey-ink-night.webp?v=hd2');
  --hero-base:#09162d;
  --hero-copy:#c3d5ed;
  --hero-accent:#9bcdfc;
