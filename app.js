@@ -2,6 +2,16 @@
  const doc=document.documentElement, modes=[...document.querySelectorAll('[data-mode]')], theme=document.querySelector('#theme'), family=document.querySelector('#family'), head=document.querySelector('.header');
  const remember=(key,value)=>{try{localStorage.setItem(key,value)}catch{}};
  function urlState(k,v){try{const u=new URL(location.href);u.searchParams.set(k,v);history.replaceState(null,'',u)}catch{}}
+ const choice=document.getElementById('art-choice');
+ if(choice){
+   choice.value=doc.dataset.scene;
+   choice.addEventListener('change',()=>{
+     const scene=choice.value;
+     doc.dataset.scene=scene;
+     remember('lexkey-scene',scene);
+     urlState('scene',scene);
+   });
+ }
  function mode(set=false){const anime=doc.classList.contains('illustrated');modes.forEach(b=>b.setAttribute('aria-pressed',String(anime===(b.dataset.mode==='anime'))));if(set){const value=anime?'anime':'classic';remember('lexkey-mode',value);urlState('mode',value);}}
  function light(set=false){const night=doc.classList.contains('night');if(theme){theme.setAttribute('aria-label',night?'切换为日间主题':'切换为夜间主题');theme.setAttribute('aria-pressed',String(night));}if(set){const value=night?'night':'light';remember('lexkey-series-theme',value);urlState('theme',value);}}
  mode();light();modes.forEach(b=>b.addEventListener('click',()=>{doc.classList.toggle('illustrated',b.dataset.mode==='anime');mode(true);const stage=document.querySelector('.scene');if(stage&&b.dataset.mode==='anime'){stage.classList.remove('is-entering');void stage.offsetWidth;stage.classList.add('is-entering');stage.addEventListener('animationend',()=>stage.classList.remove('is-entering'),{once:true});}}));
