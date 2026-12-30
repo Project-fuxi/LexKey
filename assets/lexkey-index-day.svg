@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="941" viewBox="0 0 1672 941">
+<defs>
+ <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f8fd"/><stop offset=".53" stop-color="#f5f8fd"/><stop offset="1" stop-color="#dbe9fc"/></linearGradient>
+ <linearGradient id="card1" x1="0" y1="0" x2="1" y2=".9"><stop stop-color="#f9fbff"/><stop offset="1" stop-color="#bed0ed"/></linearGradient>
+ <linearGradient id="card2" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#d2e0f6"/><stop offset="1" stop-color="#bed0ed"/></linearGradient>
+ <filter id="s" x="-25%" y="-25%" width="170%" height="175%"><feDropShadow dx="-18" dy="25" stdDeviation="30" flood-color="#395779" flood-opacity=".15"/></filter>
+ <pattern id="fine" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 8L8 0" stroke="#6f96ca" stroke-opacity=".06" stroke-width=".75"/></pattern>
+ <path id="leaf" d="M52 88Q52 64 78 64H385L417 16Q423 7 438 7H610Q632 7 641 32L655 64H725Q750 64 750 90V875Q750 900 726 900H79Q52 900 52 875Z"/>
+ <g id="ruled"><path d="M123  170h440" stroke="#6f96ca" opacity="0.19" stroke-width="2.4" stroke-linecap="round"/><circle cx="86" cy="170" r="4.5" fill="#335b9f" opacity=".17"/><path d="M123  209h350" stroke="#6f96ca" opacity="0.20500000000000002" stroke-width="2.4" stroke-linecap="round"/><circle cx="86" cy="209" r="4.5" fill="#335b9f" opacity=".17"/><path d="M123  248h415" stroke="#6f96ca" opacity="0.22" stroke-width="2.4" stroke-linecap="round"/><circle cx="86" cy="248" r="4.5" fill="#335b9f" opacity=".17"/><path d="M123  287h295" stroke="#6f96ca" opacity="0.19" stroke-width="2.4" stroke-linecap="round"/><circle cx="86" cy="287" r="4.5" fill="#335b9f" opacity=".17"/><path d="M123  326h390" stroke="#6f96ca" opacity="0.20500000000000002" stroke-width="2.4" stroke-linecap="round"/><circle cx="86" cy="326" r="4.5" fill="#335b9f" opacity=".17"/><path d="M123  365h440" stroke="#6f96ca" opacity="0.22" stroke-width="2.4" stroke-linecap="round"/><circle cx="86" cy="365" r="4.5" fill="#335b9f" opacity=".17"/><path d="M123  404h350" stroke="#6f96ca" opacity="0.19" stroke-width="2.4" stroke-linecap="round"/><circle cx="86" cy="404" r="4.5" fill="#335b9f" opacity=".17"/><path d="M123  443h415" stroke="#6f96ca" opacity="0.20500000000000002" stroke-width="2.4" stroke-linecap="round"/><circle cx="86" cy="443" r="4.5" fill="#335b9f" opacity=".17"/><path d="M123  482h295" stroke="#6f96ca" opacity="0.22" stroke-width="2.4" stroke-linecap="round"/><circle cx="86" cy="482" r="4.5" fill="#335b9f" opacity=".17"/><path d="M123  521h390" stroke="#6f96ca" opacity="0.19" stroke-width="2.4" stroke-linecap="round"/><circle cx="86" cy="521" r="4.5" fill="#335b9f" opacity=".17"/><path d="M113 112h540M113 602h540" stroke="#6f96ca" opacity=".26" stroke-width="1.4"/><path d="M588 149v430" stroke="#6f96ca" opacity=".25" stroke-width="1.4"/><path d="M612 22h31M612 29h22M612 36h18" stroke="#335b9f" opacity=".33" stroke-width="1.5"/></g>
+</defs>
+<rect width="1672" height="941" fill="url(#ground)"/>
+<!-- A fine ruled edge extends the metaphor, leaving the left text field clear. -->
+<g opacity=".55" fill="none" stroke="#335b9f" stroke-width="1.1">
+ <path d="M-80 845C215 845 375 832 573 734C778 633 792 422 1020 422" opacity=".19"/>
+ <path d="M-80 865C215 865 373 852 573 754C778 659 803 442 1020 442" opacity=".12"/>
+ <path d="M-80 884C215 884 373 872 573 774C778 679 813 462 1020 462" opacity=".09"/>
+ <circle cx="64" cy="845" r="3"/><circle cx="122" cy="865" r="3"/><circle cx="181" cy="884" r="3"/>
+</g>
+<g transform="translate(1050 -135) rotate(15 400 500)" filter="url(#s)">
+ <g transform="translate(132 -18) rotate(11 400 500)"><use href="#leaf" fill="#bed0ed" stroke="#6f96ca" stroke-opacity=".27"/><use href="#ruled" opacity=".5"/></g>
+ <g transform="translate(76 8) rotate(6 400 500)"><use href="#leaf" fill="url(#card2)" stroke="#ffffff" stroke-opacity=".39"/><use href="#ruled" opacity=".7"/></g>
+ <g transform="translate(16 37) rotate(0 400 500)"><use href="#leaf" fill="url(#card1)" stroke="#ffffff" stroke-opacity=".65"/><use href="#leaf" fill="url(#fine)"/><use href="#ruled"/><path d="M59 83h320l35-54" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="1.5"/></g>
+</g>
+<!-- Registration marks are drawn deliberately as physical print/filing details. -->
+<g stroke="#335b9f" stroke-width="1" opacity=".25" fill="none"><path d="M78 58v25H52M78 907v-25H52M1590 58v25h26M1590 907v-25h26"/><path d="M96 880h105m-105 6h73"/><circle cx="205" cy="880" r="2.5"/></g>
+</svg>

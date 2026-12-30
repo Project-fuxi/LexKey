@@ -1,33 +1,29 @@
 <!doctype html>
-<html lang="zh-CN" data-type="software">
+<html lang="zh-CN" class="night" data-direction="paper" data-type="software">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="page-type" content="software"><meta name="site-kind" content="software">
 <meta name="description" content="语钥 LexKey：Windows 本地短语库与独立加密密码箱。快捷调用、分类管理、离线使用。">
 <meta name="theme-color" content="#f5f8fc">
 <title>语钥 LexKey — 常用文字，随手即用</title>
-<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="style.css">
-</head>
+<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="style.css?v=bookmark1"><link rel="stylesheet" href="series.css"><link rel="stylesheet" href="lexkey-brand.css"><link rel="stylesheet" href="lexkey-v5.css"><script src="appearance.js"></script>
+<link rel="stylesheet" href="stage.css"></head>
 <body>
 <a class="skip" href="#main">跳至内容</a>
-<header class="header"><div class="wrap nav">
-<a class="brand" href="#top"><img src="assets/icon.png" alt="" width="38" height="38"><span>语钥 <small>LexKey</small></span></a>
-<nav aria-label="主导航"><a href="#features">功能</a><a href="#demo">体验</a><a href="#security">安全</a></nav>
-<div class="modes" role="group" aria-label="网页外观"><button type="button" data-mode="classic" aria-pressed="true">经典模式</button><button type="button" data-mode="anime" aria-pressed="false">二次元模式</button></div>
-</div></header>
+<header class="header"><div class="wrap nav"><a class="brand" href="#top"><img src="assets/icon.png" alt="" width="38" height="38"><span>语钥 <small>LexKey</small></span></a><nav id="topnav" aria-label="主导航"><a href="#top" aria-current="page">首页</a><a href="#features">功能</a><a href="#demo">在线体验</a><a href="#security">安全</a><a href="#download">下载</a></nav><div class="header-tools"><button type="button" id="theme" aria-label="切换为日间主题" title="日间 / 夜间"><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><g id="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g><path id="moon" d="M21 14a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></svg></button><details id="family"><summary aria-label="查看 L 系列工具"><svg class="lmark" viewBox="0 0 28 28" aria-hidden="true"><path d="M5 3v17q0 3 3 3h16" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M12 5v11h11" stroke="currentColor" fill="none" stroke-width="3" stroke-linecap="round" opacity=".55"/></svg><span class="family-label">L 系列</span><span aria-hidden="true">⌄</span></summary><div><b>L 系列工具</b><a href="#top" aria-current="page"><img src="assets/icon.png" alt="">语钥 LexKey</a><a href="https://project-fuxi.github.io/LayerUnpacker/"><img src="assets/series/logo.png" alt="">叠解 LayerUnpacker <span aria-hidden="true">↗</span></a></div></details></div></div></header>
 <main id="main">
 <section id="top" class="hero wrap" aria-labelledby="hero-title">
 <div class="hero-copy" data-enter>
-<p class="eyebrow"><span class="dot"></span> 语钥　<span lang="zh-Latn" style="text-transform:none">yǔ yuè</span>　/　Windows</p>
-<h1 id="hero-title">常用的话，<br><em>只写一遍。</em></h1>
-<p class="lead classic">把常用回复存进本地短语库。下次在聊天框或文档里，按下 Ctrl + Alt + Space，搜几个字就能填入整句。</p>
-<p class="lead anime">我是小语钥。把常用回复存好，下次只要搜「会议」，我就陪你把整句填进聊天框。</p>
-<div class="actions"><a class="btn primary" href="#demo">试试快速搜索　↓</a><a class="btn secondary" href="#download">查看发布进度</a></div><p class="lx-start"><a href="#guide">第一次用？查看使用指南 ↓</a></p>
-<div class="meta"><span>Windows x64</span><span>本地运行</span><span>独立密码箱</span></div>
+<div class="hero-topline"><div class="modes" role="group" aria-label="网页外观"><button type="button" data-mode="classic" aria-pressed="true">经典模式</button><button type="button" data-mode="anime" aria-pressed="false">二次元模式</button></div></div>
+<h1 id="hero-title"><span class="classic title-classic">常用文字，<br><em>随手即用。</em></span><span class="anime title-anime">常用的话，<br><em>只写一遍。</em></span></h1>
+<p class="lead classic">把常用回复收进本地短语库。下次在聊天框或文档里，按下快捷键，搜几个字就能填入整句。</p>
+<p class="lead anime">我是小语钥。把常用的话收好，下次需要时，只要搜几个字，我就陪你把整句找回来。</p>
+<div class="actions"><a class="btn primary" href="#demo">体验快搜 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="btn secondary" href="#guide">使用指南 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+<div class="meta"><span>Windows x64</span><span>本地运行</span><a class="release-mini" href="#download">公开稳定版待首发</a></div>
 </div>
-<div class="anime scene"><img class="desk" src="assets/studio.webp" alt=""><img class="screen" src="assets/manager.webp" alt="语钥短语管理界面"><img class="reader" src="assets/reader14.webp" alt="小语钥捧着翻开的书"></div><div class="classic hero-visual" data-enter><div class="visual-grid"></div><div class="window manager-window"><div class="window-title"><img src="assets/icon.png" alt="" width="18" height="18"> 短语管理 <span>—　□　×</span></div><img src="assets/manager.webp" alt="语钥实际短语管理界面，使用合成短语" width="1040" height="680"></div><div class="window quick-window"><div class="window-title"><img src="assets/icon.png" alt="" width="18" height="18"> 语钥 <span>×</span></div><img src="assets/main.webp" alt="语钥实际主界面，含示例常用短语"></div><div class="shortcut-chip"><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Space</kbd><span>随时唤出</span></div></div>
+<div class="anime scene"><div class="desk-frame"><img class="desk" src="assets/studio.webp" alt=""><a class="screen-link" href="assets/manager.webp" target="_blank" rel="noopener" aria-label="查看小语钥桌面中的实际短语管理界面原图（新窗口）"><img class="screen" src="assets/manager.webp" alt="语钥短语管理界面"></a></div><img class="reader" src="assets/reader14.webp" alt="小语钥捧着翻开的书"><a class="story-note" href="#demo" data-try-phrase="会议" aria-label="打开示例快搜并搜索会议"><small>小语钥的便笺</small><strong>会议提醒</strong><span>试着把这句话找出来 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span></a></div><div class="classic hero-visual" data-enter><div class="visual-grid"></div><a class="window manager-window shot-link" href="assets/manager.webp" target="_blank" rel="noopener" aria-label="查看短语管理界面原图（新窗口）"><div class="window-title"><img src="assets/icon.png" alt="" width="18" height="18"> 短语管理 <span aria-hidden="true">放大截图 ↗</span></div><img src="assets/manager.webp" alt="语钥实际短语管理界面，使用示例短语" width="1800" height="1177"></a><a class="window quick-window shot-link" href="assets/main.webp" target="_blank" rel="noopener" aria-label="查看语钥主界面原图（新窗口）"><div class="window-title"><img src="assets/icon.png" alt="" width="18" height="18"> 语钥 <span aria-hidden="true">放大截图 ↗</span></div><img src="assets/main.webp" alt="语钥实际主界面，含示例常用短语"></a><div class="shortcut-chip"><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Space</kbd><span>随时唤出</span></div></div><p class="hero-caption"><span class="classic">历史开发版实机截图 · 示例数据</span><span class="anime">小语钥的书桌 · 原角色与真实产品截图</span></p>
 </section>
-<section class="replay wrap"><div><p class="eyebrow">LEXKEY　/　08 s</p><h2>回车之后，<br>文字去了哪儿？</h2><p>看语钥把「会议提醒：明天下午三点，线上见。」填回原来的输入框。</p><small>独立测试窗口实录 · 慢放 · 无声</small></div><video controls muted playsinline preload="metadata" aria-label="快搜输入会议，按回车将通知填回测试窗口" src="assets/demo.mp4"></video></section><section id="features" class="section feature-section"><div class="wrap">
+<section class="replay wrap"><div><p class="eyebrow">LEXKEY　/　08 s</p><h2>回车之后，<br>文字去了哪儿？</h2><p>看语钥把「会议提醒：明天下午三点，线上见。」填回原来的输入框。</p><small>独立测试窗口实录 · 慢放 · 无声</small></div><video poster="assets/demo-poster.webp" controls muted playsinline preload="metadata" aria-label="快搜输入会议，按回车将通知填回测试窗口" src="assets/demo.mp4"></video></section><section id="features" class="section feature-section"><div class="wrap">
 <div class="section-head"><p class="eyebrow">01 / WORKFLOW</p><h2>存好短语，<br>在哪儿都能用。</h2><p>把散落在文档、便签和聊天记录里的常用内容变成随时可调用的短语库。</p></div>
 <div class="feature-grid">
 <article class="feature"><span class="number">01</span><svg class="glyph" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="29" rx="5"/><path d="M6 19h36M19 19v20M24 26h12m-12 6h8"/></svg><h3>组织与检索</h3><p>分组、收藏、备注与搜索别名；支持分组拖动、批量管理及 XLSX / JSON 导入导出。</p></article>
@@ -41,7 +37,7 @@
 <div class="demo-workspace">
 <div class="demo-toolbar"><span class="status-dot"></span> 快搜演示 <span class="local-label">网页模拟 · 不访问系统剪贴板</span></div>
 <div class="anime guide"><i aria-hidden="true" class="anime pose searching"></i><span id="hint"></span></div><label for="query">搜索短语、备注或别名</label><div class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="query" type="search" placeholder="试试：会议 / huiyi / 回复" autocomplete="off" aria-controls="results"></div>
-<div id="results" class="results" aria-label="匹配短语"></div><div class="target-head"><label for="target">示例输入区域</label><span id="demo-status" aria-live="polite"></span></div><textarea id="target" rows="3" placeholder="选择上方短语，文字将在这里出现。"></textarea>
+<div id="match-count" class="match-count" role="status">4 条示例短语</div><div id="results" class="results" aria-label="匹配短语"></div><div class="target-head"><label for="target">示例输入区域</label><span id="demo-status" aria-live="polite"></span></div><textarea id="target" rows="3" placeholder="选择上方短语，文字将在这里出现。"></textarea>
 </div></div></section>
 <section class="wrap calendar"><i aria-hidden="true" class="anime pose date"></i><div><p class="eyebrow">动态模板</p><h2>开会时间改了？</h2><p>换掉日期和时间，看看同一条通知怎么变。</p><label>日期 <select id="day"><option>明天</option><option>周五</option><option>下周一</option></select></label> <label>时间 <select id="hour"><option>三</option><option>四</option><option>五</option></select> 点</label><output id="notice" aria-live="polite">会议提醒：明天下午三点，线上见。</output></div></section><section id="security" class="section security-section"><div class="wrap split">
 <div><p class="eyebrow">03 / LOCAL FIRST</p><h2>本地数据。<br>独立密码箱。</h2><p>短语与敏感凭据分开管理。密码箱采用独立主密码和加密存储，支持加密备份与恢复。</p><p>默认情况下，切换页面、关闭窗口或空闲五分钟后，密码箱仍保持解锁。你可以在设置中分别开启自动锁定。共用电脑上建议关闭“记住我”和“自动登录”。</p><div class="security-points"><div><strong>本地优先</strong><span>核心短语调用和密码箱功能无需云端账户。</span></div><div><strong>加密实现</strong><span>Windows CNG、AES-GCM 与 PBKDF2；记忆登录使用当前 Windows 用户 DPAPI。</span></div><div><strong>边界明确</strong><span>普通短语及普通备份为明文，不适合保存密码。密码箱不能防御同用户权限下的恶意程序，未完成独立安全审计。</span></div></div></div>
@@ -60,5 +56,5 @@
 <section id="download" class="section download-section"><div class="wrap download-layout"><div><p class="eyebrow">05 / RELEASE</p><h2>语钥开发版<br>1.0.0.8</h2><p>Windows x64 · 公开下载尚未开放</p></div><div class="release-panel"><i aria-hidden="true" class="anime pose parcel"></i><h3>这次更新了什么？</h3><p>旧库迁移前先检查文件，保存遇到临时占用会重试。如果预览后短语库发生变化，导入前会请你重新确认。</p><p><a href="quality.html">查看验证结果</a> · <a href="https://github.com/Project-fuxi/LexKey/blob/main/docs/DOWNLOAD.md">安装与校验指南</a> · <a href="https://github.com/Project-fuxi/LexKey/releases">正式发行记录</a></p><a class="btn secondary" href="https://github.com/Project-fuxi/LexKey">查看 GitHub 项目 ↗</a></div></div></section>
 </main>
 <div class="anime farewell"><i aria-hidden="true" class="anime pose wave"></i><strong>下次写通知，记得叫我呀。</strong></div><footer><div class="wrap footer"><a class="brand" href="#top"><img src="assets/icon.png" alt="" width="32" height="32"><span>语钥 <small>LexKey</small></span></a><p>外观切换仅影响网页。<br>个人维护项目，基于 MIT 许可的 QuickSay 开源项目整合与扩展。<br><a href="#guide">使用指南</a> · <a href="privacy.html">隐私与数据</a> · <a href="quality.html">关于项目</a> · <a href="https://github.com/Project-fuxi/LexKey/blob/main/docs/FAQ.md">常见问题</a> · <a href="https://github.com/Project-fuxi/LexKey/issues">问题反馈</a> · <a href="LICENSE.txt">原始许可</a> · <a href="THIRD_PARTY_NOTICES.md">第三方声明</a></p><span>© 2026 LexKey</span></div></footer>
-<script src="app.js" defer></script>
+<script src="app.js?v=bookmark1" defer></script>
 </body></html>

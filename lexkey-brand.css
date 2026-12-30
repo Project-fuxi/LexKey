@@ -1,0 +1,154 @@
+/* LexKey brand exploration. Navigation and component language belong to L-series;
+   its art and layout are independently designed around storing and recalling language. */
+:root{
+ --view:url('assets/lexkey-paper-art.webp');
+ --hero-base:#e0e7f4;
+ --hero-height:950px;
+ --hero-copy:#365174;
+ --hero-accent:#0864ca;
+ --hero-ink:#102c4c;
+ --hero-film:#f6f9fd;
+ --hero-heading-width:1120px;
+}
+:root.night{
+ --view:url('assets/lexkey-ink-night.webp');
+ --hero-base:#09162d;
+ --hero-copy:#c3d5ed;
+ --hero-accent:#9bcdfc;
+ --hero-ink:#f3f8ff;
+ --hero-film:#081426;
+}
+:root[data-direction="index"]{--view:url('assets/lexkey-index-day.svg');--hero-base:#f5f8fd;--hero-height:875px}
+:root[data-direction="index"].night{--view:url('assets/lexkey-index-night.svg');--hero-base:#080f20}
+body,.illustrated body{
+ background:linear-gradient(var(--hero-base) 0,var(--hero-base) calc(var(--hero-height) - 140px),var(--paper) var(--hero-height));
+}
+body.quality-page{background:var(--paper)}
+body:before{
+ height:var(--hero-height);
+ background:var(--view) center center/cover no-repeat;
+ -webkit-mask-image:linear-gradient(#000 0%,#000 82%,transparent 100%);
+ mask-image:linear-gradient(#000 0%,#000 82%,transparent 100%);
+}
+body.quality-page:before{height:250px;opacity:.10}
+.hero:after,.night .hero:after,.birds{display:none!important;content:none!important;animation:none!important}
+.hero,.illustrated .hero{padding-top:38px;position:relative}
+.hero-topline{margin-bottom:19px}
+.hero h1{color:var(--hero-ink);font-weight:800;letter-spacing:-.047em;line-height:1.18;max-width:var(--hero-heading-width);margin-bottom:18px}
+.hero h1 em{color:var(--hero-accent)}
+.hero .lead{font-size:clamp(16px,1.4vw,20px);color:var(--hero-copy);line-height:1.72;max-width:815px;margin-bottom:25px}
+.night .hero .lead,.night .meta{text-shadow:none}
+.nav nav a,.header-tools{color:var(--navtext)}
+.hero .meta{font-size:12px}
+.hero-visual.classic{width:min(840px,91%);min-height:440px;aspect-ratio:1.72;margin-top:30px}
+.visual-grid{inset:4% 0 0;background:radial-gradient(ellipse at 55% 46%,#aec9e328,transparent 67%)}
+.night .visual-grid{background:radial-gradient(ellipse at 55% 46%,#6593c321,transparent 69%)}
+.manager-window{width:80%;right:7%;top:1%;transform:rotate(-3deg)}
+.quick-window{width:31%;left:4%;top:18%;transform:rotate(2deg)}
+.shortcut-chip{right:4%;bottom:9%}
+.hero .scene.anime{width:min(720px,84%);aspect-ratio:1.61;margin:29px auto 12px}
+.scene .desk{border-radius:14px;box-shadow:0 24px 60px #2238584a}
+.night .scene .desk{border-color:#8aa4c6;box-shadow:0 24px 60px #020b1b86}
+.scene .reader{right:-5%;bottom:0}
+.hero-caption{margin:1px auto 0;color:var(--muted)}
+.hero-caption>.classic,.hero-caption>.anime{font-size:12px;letter-spacing:.015em}
+/* Day and night paper art have separate originals, not a filter. On portrait
+   devices the edge crops are recomposed into two soft side curtains so the
+   central header and product remain legible without horizontally crushing the art. */
+@media(max-width:580px){
+ :root{--hero-height:760px}
+ body:not(.quality-page):before,body:not(.quality-page):after{
+  content:"";position:absolute;top:0;height:var(--hero-height);width:50%;z-index:0;pointer-events:none;
+  background:var(--view) no-repeat;background-size:auto 100%;
+  opacity:.85;
+ }
+ body:not(.quality-page):before{
+  left:0;right:auto;background-position:left top;
+  -webkit-mask-image:linear-gradient(90deg,#000,rgba(0,0,0,.8) 36%,transparent 100%),linear-gradient(#000 0 80%,transparent 100%);
+  mask-image:linear-gradient(90deg,#000,rgba(0,0,0,.8) 36%,transparent 100%),linear-gradient(#000 0 80%,transparent 100%);mask-composite:intersect;
+ }
+ body:not(.quality-page):after{
+  right:0;left:auto;background-position:right top;
+  -webkit-mask-image:linear-gradient(270deg,#000,rgba(0,0,0,.8) 36%,transparent 100%),linear-gradient(#000 0 80%,transparent 100%);
+  mask-image:linear-gradient(270deg,#000,rgba(0,0,0,.8) 36%,transparent 100%),linear-gradient(#000 0 80%,transparent 100%);mask-composite:intersect;
+ }
+ .hero,.illustrated .hero{padding-top:16px}
+ .hero-topline{margin-bottom:15px}
+ .hero h1{font-size:clamp(39px,10.9vw,53px);line-height:1.16;margin-bottom:13px}
+ .hero .lead{font-size:15px;width:95%;max-width:370px;margin-bottom:20px}
+ .hero .meta{font-size:11px}
+ .hero-visual.classic{width:100%;min-height:250px;aspect-ratio:1.23;margin-top:27px}
+ .manager-window{width:85%;right:2%;top:5%}
+ .quick-window{width:40%;left:0;top:18%}
+ .shortcut-chip{right:0;bottom:6%}
+ .hero .scene.anime{width:97%;aspect-ratio:1.33;margin-top:26px}
+ .scene .reader{bottom:1%;right:-4%}
+ .hero-caption{font-size:11px;margin-top:4px}
+ .hero-caption>.classic,.hero-caption>.anime{font-size:11px}
+}
+@media(min-width:581px) and (max-width:820px){
+ :root{--hero-height:880px}
+ .hero,.illustrated .hero{padding-top:25px}
+ .hero-visual.classic{min-height:0;width:min(690px,100%);margin-top:32px;aspect-ratio:1.48}
+ .hero .scene.anime{width:min(650px,93%)}
+}
+@media(max-width:355px){.hero-visual.classic{min-height:225px}.hero .meta{font-size:10px}.hero h1{font-size:39px}.hero .lead{margin-bottom:16px}}
+/* Alternative A — '字序索引'. Distinct asymmetric composition, a structured
+   vector index and ruled catalogue leaves. This is a reviewable, real layout,
+   rather than a swapped photo in the same template. */
+@media (min-width:930px){
+ :root[data-direction="index"] .hero{
+  display:grid;
+  grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);
+  gap:32px;
+  align-items:center;
+  justify-items:stretch;
+  min-height:calc(var(--hero-height) - var(--nav-height));
+  padding-top:50px;padding-bottom:92px;
+ }
+ :root[data-direction="index"] .hero-copy{text-align:left;padding:0 0 24px;max-width:590px}
+ :root[data-direction="index"] .hero-topline{justify-content:flex-start;flex-wrap:wrap;gap:13px;margin:0 0 24px}
+ :root[data-direction="index"] .hero h1{font-size:clamp(52px,4.9vw,77px);line-height:1.16;white-space:normal;margin:0 0 24px}
+ :root[data-direction="index"] .hero h1 br{display:initial}
+ :root[data-direction="index"] .hero .lead{max-width:490px;font-size:19px;margin:0 0 30px;text-wrap:pretty}
+ :root[data-direction="index"] .actions{justify-content:flex-start}
+ :root[data-direction="index"] .meta{margin:17px 0 0}
+ :root[data-direction="index"] .hero-visual.classic{width:100%;min-height:465px;aspect-ratio:1.2;margin:0}
+ :root[data-direction="index"] .manager-window{width:95%;right:0;top:11%}
+ :root[data-direction="index"] .quick-window{width:42%;left:0;top:24%}
+ :root[data-direction="index"] .shortcut-chip{right:0;bottom:7%}
+ :root[data-direction="index"] .hero .scene.anime{width:96%;margin:0 0 0 auto;aspect-ratio:1.35}
+ :root[data-direction="index"] .scene .screen-link{top:12.1%;height:39.7%}
+ :root[data-direction="index"] .scene .reader{bottom:4%;right:-4%;width:58%}
+ :root[data-direction="index"] .hero-caption{grid-column:2;margin:-44px auto 0;align-self:start;text-align:center}
+ :root[data-direction="index"] .visual-grid{background:radial-gradient(ellipse at 60% 45%,#98bff431,transparent 72%)}
+}
+@media(max-width:580px){
+ :root[data-direction="index"] body:not(.quality-page):before{background-position:left top;opacity:.55}
+ :root[data-direction="index"] body:not(.quality-page):after{background-position:right top;opacity:.65}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Selected art direction refinements after a real desktop/mobile render review. */
+@media(min-width:930px){
+ :root[data-direction="paper"] .hero{padding-top:27px}
+ :root[data-direction="paper"] .hero-topline{margin-bottom:17px}
+ :root[data-direction="paper"] .hero-visual.classic{width:min(780px,91%);min-height:414px;aspect-ratio:1.71;margin-top:22px}
+ :root[data-direction="paper"] .hero .scene.anime{margin-top:24px}
+ :root[data-direction="paper"] .hero h1{margin-bottom:16px}
+ :root[data-direction="paper"] .hero .lead{margin-bottom:22px}
+}
+@media(max-width:580px){
+ :root[data-direction="paper"] body:not(.quality-page):before,
+ :root[data-direction="paper"] body:not(.quality-page):after{
+  top:135px;height:calc(var(--hero-height) - 135px);opacity:.78;
+ }
+ :root[data-direction="paper"] body:not(.quality-page):before{
+  -webkit-mask-image:linear-gradient(90deg,#000 0%,rgba(0,0,0,.85) 28%,transparent 98%),linear-gradient(transparent 0%,#000 28%,#000 78%,transparent 100%);
+  mask-image:linear-gradient(90deg,#000 0%,rgba(0,0,0,.85) 28%,transparent 98%),linear-gradient(transparent 0%,#000 28%,#000 78%,transparent 100%);mask-composite:intersect;
+ }
+ :root[data-direction="paper"] body:not(.quality-page):after{
+  -webkit-mask-image:linear-gradient(270deg,#000 0%,rgba(0,0,0,.85) 28%,transparent 98%),linear-gradient(transparent 0%,#000 28%,#000 78%,transparent 100%);
+  mask-image:linear-gradient(270deg,#000 0%,rgba(0,0,0,.85) 28%,transparent 98%),linear-gradient(transparent 0%,#000 28%,#000 78%,transparent 100%);mask-composite:intersect;
+ }
+}
